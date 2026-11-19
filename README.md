@@ -27,6 +27,6 @@ I'm an AI-pilled GTM operator. I build AI GTM systems with Claude Code for B2B S
 YouTube [@genesysgrowth](https://youtube.com/@genesysgrowth) · X [@matteo_titta](https://x.com/matteo_titta) · LinkedIn [in/matteo-titta](https://linkedin.com/in/matteo-titta) · [genesysgrowth.com](https://genesysgrowth.com)
 
 ## Latest on YouTube
-<!-- BLOG-POST-LIST:START -->- [Brand kit and tone of voice in Claude Code](https://www.youtube.com/watch?v=DvjVsKGIxWw)<br>- [Positioning and messaging with Claude Code](https://www.youtube.com/watch?v=PlwnJWWmEd0)<br>- [5 context files Claude Code needs to sound like you](https://www.youtube.com/watch?v=9jvigSHKlqg)<br>- [5 mistakes marketers make setting up Claude Code](https://www.youtube.com/watch?v=ZQGacp8LJIo)<br><!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [How to execute a product launch in 30 minutes with Claude Code](https://www.youtube.com/watch?v=RihEGF08cXc)<br>- [How to build a brand kit and tone of voice with Claude Code](https://www.youtube.com/watch?v=DvjVsKGIxWw)<br>- [How to turn context into GTM strategy with Claude Code](https://www.youtube.com/watch?v=PlwnJWWmEd0)<br>- [How to give Claude Code critical context to know your business, customers, and market](https://www.youtube.com/watch?v=9jvigSHKlqg)<br><!-- BLOG-POST-LIST:END -->
 
 _currently: shipping a new GTM skill every week._
